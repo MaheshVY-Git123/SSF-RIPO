@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EDIT_006 Verify First Name rejects non-alphabet at beginning</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>25acbb42-d37e-420c-8d47-afb00620608c</testCaseGuid>
+</TestCaseEntity>

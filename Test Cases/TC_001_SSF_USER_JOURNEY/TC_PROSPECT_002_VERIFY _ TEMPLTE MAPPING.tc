@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PROSPECT_002_VERIFY _ TEMPLTE MAPPING</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e30aafa0-6055-44ca-bcd9-c913f27d2057</testCaseGuid>
+</TestCaseEntity>

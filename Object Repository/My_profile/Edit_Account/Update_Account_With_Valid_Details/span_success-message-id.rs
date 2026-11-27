@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_success-message-id</name>
+   <tag></tag>
+   <elementGuidId>138554ce-d61e-4824-b896-267e1bc460b1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#success-message-id</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'success-message-id']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Details updated successfully!&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ba81a74e-6218-4cf2-bddb-cb76ee430de2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>success-message-id</value>
+      <webElementGuid>708cff6b-b5ca-48d2-9526-25eba22ccdb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Details updated successfully!</value>
+      <webElementGuid>184ca25b-383b-4842-85cc-d7a9683a73e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a09edb9882e89361b03955191189ae0b</value>
+      <webElementGuid>852ecb02-6988-41a6-8494-dd75eece89ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'success-message-id']</value>
+      <webElementGuid>68600c7f-41f2-437f-abff-ada563f2401f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'success-message-id']</value>
+      <webElementGuid>9e89f6b2-981b-41f6-a2d7-19d54ca5ed63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'success-message-id' and (text() = 'Details updated successfully!' or . = 'Details updated successfully!')]</value>
+      <webElementGuid>6435547b-efa4-4bf7-8cd1-dbd37b420d28</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

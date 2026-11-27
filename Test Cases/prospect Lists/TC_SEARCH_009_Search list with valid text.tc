@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_SEARCH_009_Search list with valid text</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>70287f40-f1ce-4a3b-9cdd-95faacc4ff05</testCaseGuid>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>fb73accf-7f9b-4737-bee5-5d859d6faf91</id>
+      <masked>false</masked>
+      <name>Serach_input</name>
+   </variable>
+</TestCaseEntity>

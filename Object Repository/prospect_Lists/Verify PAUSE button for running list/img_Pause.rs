@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Pause</name>
+   <tag></tag>
+   <elementGuidId>1eecd1d7-f0b5-4191-9289-d4568edc85aa</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.campagin_card.selected_item_style .Paused</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Paused ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\37 04973&quot;] >> internal:role=img[name=&quot;pauseInactive.png&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>987c87db-3377-4503-89b6-307190efc77e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/pauseInactive.png</value>
+      <webElementGuid>c47ed1d9-4dce-4de2-b58b-9daa1d1feb87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>status_icon_style Paused</value>
+      <webElementGuid>e8218f94-f24f-475f-92b4-5f7505a1d684</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>pauseInactive.png</value>
+      <webElementGuid>469d23b9-c66d-40cb-a484-48d9f3ffd96a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Pause</value>
+      <webElementGuid>ca3fd14f-d874-4126-b13e-0894c5a88414</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-663ecae9299de139e65bc6c46f67bb5a</value>
+      <webElementGuid>e9c6872c-ba9f-43cf-aad4-f2618f63a366</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Paused ')]</value>
+      <webElementGuid>465a0996-ea8b-4e53-8032-ff4daf903e11</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Paused ')]</value>
+      <webElementGuid>84f4a9a1-7002-4b53-9a8c-8f988d26996f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/pauseInactive.png' and @alt = 'pauseInactive.png' and @title = 'Pause']</value>
+      <webElementGuid>c81d064c-2378-47dc-adc9-76b7d3b909f7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that the Find Prospects page loads correctly.</description>
+   <name>TC_PROSPECT_001_Verify_Prospects_Page_Load</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74a39f5b-72e4-4949-a22f-a3507e7bff33</testCaseGuid>
+</TestCaseEntity>

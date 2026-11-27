@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_SUPPORT_002_Verify_Live_Support_Call</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0f5ad5d4-2146-4809-b1e1-3525ff08bedc</testCaseGuid>
+</TestCaseEntity>

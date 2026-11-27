@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_006 _Cancel Advanced Search</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>778fb03c-d8b6-4c85-b15f-da89bf9102ad</testCaseGuid>
+</TestCaseEntity>

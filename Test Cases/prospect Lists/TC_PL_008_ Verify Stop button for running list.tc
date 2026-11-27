@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PL_008_ Verify Stop button for running list</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>11dac21d-c6ef-4836-b18c-f4b22d41b0a6</testCaseGuid>
+</TestCaseEntity>

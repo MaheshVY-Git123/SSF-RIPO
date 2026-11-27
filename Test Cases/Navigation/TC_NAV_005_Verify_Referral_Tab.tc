@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_NAV_005_Verify_Referral_Tab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>03f7a7dc-f1be-4126-abfe-059cdb27548d</testCaseGuid>
+</TestCaseEntity>

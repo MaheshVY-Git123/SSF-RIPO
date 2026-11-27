@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EDIT_003_Verify_Email_Field_Is_ReadOnly</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>33709cba-2644-42d9-82c7-e2370232d7d4</testCaseGuid>
+</TestCaseEntity>

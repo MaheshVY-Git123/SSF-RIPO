@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_success-message-id</name>
+   <tag></tag>
+   <elementGuidId>7c17206a-0f29-452f-a77c-00ab54a5810b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#success-message-id</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'success-message-id']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Password changed successfully!&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>c8821ef4-ff02-4040-aa20-6829330300d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>success-message-id</value>
+      <webElementGuid>20db399b-af4c-49b5-9776-d745a1e58feb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Password changed successfully!</value>
+      <webElementGuid>a6ed86a9-61d8-4399-ab56-8a4559269ea9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a09edb9882e89361b03955191189ae0b</value>
+      <webElementGuid>55c2cc6f-227e-43de-a8b3-2acabea0c82a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'success-message-id']</value>
+      <webElementGuid>526c8b78-d317-4d59-bf86-03225471e036</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'success-message-id']</value>
+      <webElementGuid>777bc89f-7182-4c45-afe6-e330c259e1d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'success-message-id' and (text() = 'Password changed successfully!' or . = 'Password changed successfully!')]</value>
+      <webElementGuid>c352ac21-a8cb-41bf-8c10-b25ad78e489a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

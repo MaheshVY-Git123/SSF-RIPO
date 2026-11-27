@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_New Account</name>
+   <tag></tag>
+   <elementGuidId>8b85ae9c-6b2f-4e52-adc8-35849a51de80</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.symbol.cursor-pointer</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' symbol ') and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^New Account$/ >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>07ca63b8-a5f6-419f-be66-79e812b58500</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer symbol d-flex align-items-center symbol-30px symbol-md-40px</value>
+      <webElementGuid>ee6318dc-8bc1-43d6-9fd9-3d1bfe3e5711</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-trigger</name>
+      <type>Main</type>
+      <value>click</value>
+      <webElementGuid>4696e8ef-1c44-49c5-8665-44441031133c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-attach</name>
+      <type>Main</type>
+      <value>parent</value>
+      <webElementGuid>778424a7-352a-4488-ac9d-7ffb9f879e1c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-placement</name>
+      <type>Main</type>
+      <value>bottom-end</value>
+      <webElementGuid>da5e7d61-d5e6-4b90-8268-f4797b698698</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-flip</name>
+      <type>Main</type>
+      <value>bottom</value>
+      <webElementGuid>3b567128-2f3d-41e1-bbbe-81d0a7e58c8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>New Account</value>
+      <webElementGuid>dba578a9-1f40-4254-9f3f-38e7c2511d05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bb28150ada502765bbd59ea7e85a14a5</value>
+      <webElementGuid>9b4f72a7-7634-4938-952a-7f4a1459d1a0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' symbol ') and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ')]</value>
+      <webElementGuid>2271b4b7-c14c-474b-a847-6290639f34d4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' symbol ') and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ')]</value>
+      <webElementGuid>6ea7eae4-c0ce-4392-8a04-b6e54f1612d2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'New Account' or . = 'New Account')]</value>
+      <webElementGuid>0305f896-47d1-482f-a294-c58d025f0cd9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

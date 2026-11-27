@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PL_007 _Verify Stopped list cannot be deleted</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a8c7ee37-c840-45ce-84ee-d5b3284b26ff</testCaseGuid>
+</TestCaseEntity>

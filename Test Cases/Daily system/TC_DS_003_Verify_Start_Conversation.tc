@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DS_003_Verify_Start_Conversation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>429a70b8-dabf-4ecd-835d-c9fc36b60627</testCaseGuid>
+</TestCaseEntity>

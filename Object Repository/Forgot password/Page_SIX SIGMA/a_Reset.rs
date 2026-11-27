@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Reset</name>
+   <tag></tag>
+   <elementGuidId>3a6c92e7-5bb5-406f-838a-7d0ed8a42976</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.link-primary.reset-color</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' link-primary ') and contains(concat(' ', normalize-space(@class), ' '), ' reset-color ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Reset&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>651071f4-8f28-44a5-ab99-edbdd8cf3164</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>link-primary reset-color</value>
+      <webElementGuid>c35bb263-3c4f-41f9-ad3a-dfa9af49fda6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/reset-password</value>
+      <webElementGuid>ad2c60e6-50ee-4bc9-bb86-d8f7aec06c4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Reset</value>
+      <webElementGuid>c462815b-9f78-4d91-ac29-5db3067e6d30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-610342b681373318b59534bb1336d724</value>
+      <webElementGuid>4d2e1258-eb04-4b02-9af6-425bdf650fc4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' link-primary ') and contains(concat(' ', normalize-space(@class), ' '), ' reset-color ')]</value>
+      <webElementGuid>c4313888-8c20-4498-ba88-557176b9665e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' link-primary ') and contains(concat(' ', normalize-space(@class), ' '), ' reset-color ')]</value>
+      <webElementGuid>a33bf7b2-eb2f-4ad0-8092-60ac6946301a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/reset-password' and (text() = 'Reset' or . = 'Reset')]</value>
+      <webElementGuid>47547bf2-7d07-4248-bac3-3d85a4e3f8fa</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

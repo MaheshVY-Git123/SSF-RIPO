@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PL_001_ Verify Prospect Lists page is displayed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a0ea32d8-84b1-45d3-8484-9f57ba1257ac</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Stopeed</name>
+   <tag></tag>
+   <elementGuidId>08c2023d-1757-415b-88bd-c1c0848166be</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@title = 'Stopeed']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.campagin_card.selected_item_style [title=&quot;Stopeed&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\37 04971&quot;] >> internal:role=img[name=&quot;stoppedInactive.png&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>0628c694-657d-4e80-8ea2-ecc03e5a7217</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/stoppedInactive.png</value>
+      <webElementGuid>0e95c722-7d01-42b4-9618-fb908cabbe8f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>status_icon_style Stopped</value>
+      <webElementGuid>6e404957-cf36-4aa6-8887-baa3adaef321</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>stoppedInactive.png</value>
+      <webElementGuid>a1a68e4f-abb8-4a91-a71a-0db35775797d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Stopeed</value>
+      <webElementGuid>afb51a94-11d9-4745-90e8-9aa88f930746</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6e5a5bf16b08a16a7f2a1dc8b9dd5b68</value>
+      <webElementGuid>60e06427-2c8d-4646-8e1b-53265d87caaa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@title = 'Stopeed']</value>
+      <webElementGuid>2cd57a33-4f21-4ebc-a13c-cd9e3d09607c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@title = 'Stopeed']</value>
+      <webElementGuid>cb2f8d91-cd1f-47ae-934a-82e0284de338</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/stoppedInactive.png' and @alt = 'stoppedInactive.png' and @title = 'Stopeed']</value>
+      <webElementGuid>be5524f2-7259-4e08-b8e8-963074d134a6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

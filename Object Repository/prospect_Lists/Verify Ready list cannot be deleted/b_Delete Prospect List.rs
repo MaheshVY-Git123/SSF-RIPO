@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>b_Delete Prospect List</name>
+   <tag></tag>
+   <elementGuidId>61594eb3-50f1-4b98-bd8d-112525cc6e9e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h2//b</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>h2 b</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Delete Prospect List&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>b</value>
+      <webElementGuid>40c1cf5d-95fd-407a-b067-7ce6b13152ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Delete Prospect List </value>
+      <webElementGuid>b8bc0558-f348-4ee1-92bd-a7de95821b1d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f0638b6dcf01e2d639bb7de75969edcb</value>
+      <webElementGuid>e4593ef9-23b2-403a-9ab1-dca75feb2ed6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h2//b</value>
+      <webElementGuid>3e604ef3-d65e-497d-8838-6e5104c3c587</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h2//b</value>
+      <webElementGuid>3405589c-3781-432c-bb4c-523717676c60</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//b[(text() = ' Delete Prospect List ' or . = ' Delete Prospect List ')]</value>
+      <webElementGuid>f470e4f3-b6e0-4eb8-a255-d418e65a3e77</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

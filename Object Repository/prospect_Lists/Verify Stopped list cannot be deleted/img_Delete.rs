@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Delete</name>
+   <tag></tag>
+   <elementGuidId>4b10d997-276a-427e-8c7b-de83580bec69</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' delete_con ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.campagin_card.selected_item_style .delete_con</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\37 04974&quot;] >> internal:attr=[title=&quot;Delete&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>3db6f6f0-15ff-4c59-b420-a245539867ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/deleteIconCon.png</value>
+      <webElementGuid>a36d6013-4465-4e3c-b324-f837623dbd01</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Delete</value>
+      <webElementGuid>e59f8cad-2d14-4d79-9fb1-5f6038ff8e82</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>delete_con cursor-pointer</value>
+      <webElementGuid>f23c6707-b110-47bc-b939-d19160dc361e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a8cf6360ef336ed355b736635beb4d3a</value>
+      <webElementGuid>369b03c8-b324-48a5-aac6-2bfc38e14711</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' delete_con ')]</value>
+      <webElementGuid>990445a9-8265-4ae9-85f6-c2f67db3a224</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and contains(concat(' ', normalize-space(@class), ' '), ' selected_item_style ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' delete_con ')]</value>
+      <webElementGuid>1261fc16-6e5a-42bd-bdf7-541f781054a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/deleteIconCon.png' and @title = 'Delete']</value>
+      <webElementGuid>9e7060c6-4f90-4aa7-a0a3-8cf50f0be91f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

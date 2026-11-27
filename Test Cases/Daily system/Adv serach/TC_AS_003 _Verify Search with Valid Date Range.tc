@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_003 _Verify Search with Valid Date Range</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d58ff13a-2fca-4371-8d94-e7d5252e2056</testCaseGuid>
+</TestCaseEntity>

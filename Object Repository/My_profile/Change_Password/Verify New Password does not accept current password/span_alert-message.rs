@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_alert-message</name>
+   <tag></tag>
+   <elementGuidId>9dd09006-6f56-4232-aa04-a9b056e2195c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#alert-message</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'alert-message']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Current password and New password should not be same&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>fca5c863-cc94-4686-85fa-b98d212e653c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>alert-message</value>
+      <webElementGuid>d3e81f9b-52db-4c40-b78e-24f26b2bb38d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Current password and New password should not be same</value>
+      <webElementGuid>eb146b84-16f6-4e78-8d57-2549b4e087aa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8a012b69c771be4f7c4a217e6a415fa5</value>
+      <webElementGuid>53815ef4-30b4-46a4-a92b-dc15bd11102f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'alert-message']</value>
+      <webElementGuid>85340842-fb0b-4ffe-9a17-9ef6f602450a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'alert-message']</value>
+      <webElementGuid>7d3f49d1-bd38-4400-9c71-f0ea65b55592</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'alert-message' and (text() = 'Current password and New password should not be same' or . = 'Current password and New password should not be same')]</value>
+      <webElementGuid>fd837f44-7097-4866-b425-cddfc32d67f9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

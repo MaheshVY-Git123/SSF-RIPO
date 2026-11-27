@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_008_Multiple_List_status</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>076f66e0-69d0-4329-88d8-0fa89dea0b25</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DS_002_Verify_All_Daily_System_Filters</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c24be241-c52a-4388-b0f6-f89a642c7d47</testCaseGuid>
+</TestCaseEntity>

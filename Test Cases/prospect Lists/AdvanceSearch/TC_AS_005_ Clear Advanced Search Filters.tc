@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_005_ Clear Advanced Search Filters</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>81a611d0-7cf0-47ac-9c37-89c91e6e0a27</testCaseGuid>
+</TestCaseEntity>

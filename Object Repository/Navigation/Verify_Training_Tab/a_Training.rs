@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Training</name>
+   <tag></tag>
+   <elementGuidId>351194a9-ad21-4a23-b4fd-e47f31105304</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.cus_desk_style_item_ui [href=&quot;\/sixsigmafunnels\/help-guide&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@href = '/sixsigmafunnels/help-guide']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Training&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>b6d205c3-b2cd-40b9-9d00-1092aa59bfed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>menu-link cus_menu_link</value>
+      <webElementGuid>6c10f9b5-cd74-4bca-9bfb-a514f8d5ee55</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/sixsigmafunnels/help-guide</value>
+      <webElementGuid>8d85378c-b944-40c9-97d2-15b801b4430f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Training</value>
+      <webElementGuid>ab65378a-481f-45c0-8f5e-c2a830e91cbd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2ce55559c75b8a9725a1462929f0467c</value>
+      <webElementGuid>6b823a7b-1760-47f2-8f06-e688f3b48c4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@href = '/sixsigmafunnels/help-guide']</value>
+      <webElementGuid>d8cd974e-2d42-4d93-8609-8319910cee50</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@href = '/sixsigmafunnels/help-guide']</value>
+      <webElementGuid>9ac1a931-fd7c-493b-ae23-a692fb9404ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/sixsigmafunnels/help-guide' and (text() = 'Training' or . = 'Training')]</value>
+      <webElementGuid>01457a94-a920-465f-8a1f-f111a61355ac</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

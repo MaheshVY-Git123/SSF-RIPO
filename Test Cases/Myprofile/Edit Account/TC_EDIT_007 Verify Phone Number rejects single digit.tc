@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EDIT_007 Verify Phone Number rejects single digit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4171cbbe-756f-4a09-b353-2e23268a8586</testCaseGuid>
+</TestCaseEntity>

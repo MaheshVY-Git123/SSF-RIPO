@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_002_ Search by Valid List Name</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50e30e57-2b64-4faa-95e7-adcb5c8a4277</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>c3ed9189-053c-4eb9-8c91-bde5b431d898</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/prospect list/search_list</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>c3ed9189-053c-4eb9-8c91-bde5b431d898</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Serach_input</value>
+      <variableId>cec06c2c-a74a-42c5-a36d-2fef3657380e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>cec06c2c-a74a-42c5-a36d-2fef3657380e</id>
+      <masked>false</masked>
+      <name>Serach_input</name>
+   </variable>
+</TestCaseEntity>

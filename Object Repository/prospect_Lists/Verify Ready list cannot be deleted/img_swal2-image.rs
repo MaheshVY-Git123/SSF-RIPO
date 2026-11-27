@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_swal2-image</name>
+   <tag></tag>
+   <elementGuidId>6dcf9791-5965-4db1-9b92-5a10736db68e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@src = '/media/misc/ssf_error_locked.png']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[src=&quot;\/media\/misc\/ssf_error_locked\.png&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=dialog >> img</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>644fa7dd-cd59-433a-ab9f-0475fc576f00</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>swal2-image</value>
+      <webElementGuid>4d5d0380-72c4-41a1-af42-6bf6721930fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/ssf_error_locked.png</value>
+      <webElementGuid>dc6ccc06-3245-4ab9-8e4b-87f5984739b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d6aec7dca351cef0c7031635152e0f27</value>
+      <webElementGuid>44e0762b-3d38-425b-b22f-d04a49eeb035</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@src = '/media/misc/ssf_error_locked.png']</value>
+      <webElementGuid>8371ef71-a6d6-49bc-b4ae-f7d56c8bc187</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@src = '/media/misc/ssf_error_locked.png']</value>
+      <webElementGuid>dc33d3cd-5509-4616-80d3-cef058a41f42</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/ssf_error_locked.png']</value>
+      <webElementGuid>d6d5a0e0-8368-48a1-be2a-49fbc63905da</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

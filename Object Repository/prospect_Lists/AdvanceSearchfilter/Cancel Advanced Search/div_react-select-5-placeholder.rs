@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_react-select-5-placeholder</name>
+   <tag></tag>
+   <elementGuidId>2c0cd94e-9d31-4cff-8979-64f9f52cac24</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-select__placeholder ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.react-select__placeholder</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Select Status&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>19a84d40-63da-4718-a3ec-5433baf70542</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>react-select__placeholder css-1am4ck2-placeholder</value>
+      <webElementGuid>e080dc0e-8ca5-4cd1-ae17-0bf0d48a0659</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>react-select-5-placeholder</value>
+      <webElementGuid>ec01424e-ab1d-431a-80ff-b6200f0fc267</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Select Status</value>
+      <webElementGuid>02910cce-4a97-4cf4-bb46-1a0b6980b87a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-88b5fa7398aae9103be1c40c0f6047cf</value>
+      <webElementGuid>c96a9022-7ca3-4369-abfd-a29e2b286436</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-select__placeholder ')]</value>
+      <webElementGuid>4b5d56d2-1399-4e41-93e6-aa733cbfc604</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' react-select__placeholder ')]</value>
+      <webElementGuid>4cfc7b03-b945-4613-8ba4-a69c237d36d8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'react-select-5-placeholder' and (text() = 'Select Status' or . = 'Select Status')]</value>
+      <webElementGuid>a8f25cde-3303-4c6e-ad08-a94ce51945cd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

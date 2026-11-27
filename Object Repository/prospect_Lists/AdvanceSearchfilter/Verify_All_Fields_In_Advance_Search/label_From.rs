@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_From</name>
+   <tag></tag>
+   <elementGuidId>9769eaf6-2f1e-4dcd-b04d-7aeb7c013e33</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_m_f_df ')]//*[(name() = 'div') and (position() = 1)]//label[@class and contains(concat(' ', normalize-space(@class), ' '), ' fw-bold ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.cus_m_f_df div:nth-child(1) label.fw-bold</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;From&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>ebe60913-c516-4b79-a372-ca78d533461f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fw-bold form-label</value>
+      <webElementGuid>7c148b84-a9ba-4307-ac77-8750417bac56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>From</value>
+      <webElementGuid>f3e0485e-e3cb-4884-ae75-c9203a962fbe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b31d6e9c745b66382547ddde26108ddc</value>
+      <webElementGuid>14f8e13f-bcc0-4c2d-8513-5531d11ea2d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_m_f_df ')]//*[(name() = 'div') and (position() = 1)]//label[@class and contains(concat(' ', normalize-space(@class), ' '), ' fw-bold ')]</value>
+      <webElementGuid>62881865-786e-499f-b41a-aad201972747</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_m_f_df ')]//*[(name() = 'div') and (position() = 1)]//label[@class and contains(concat(' ', normalize-space(@class), ' '), ' fw-bold ')]</value>
+      <webElementGuid>be1d5979-fcda-408f-9041-1fbb7f38f8dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'From' or . = 'From')]</value>
+      <webElementGuid>61313ceb-0720-4086-a08f-adad8bf559cb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

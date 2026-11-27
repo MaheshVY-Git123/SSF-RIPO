@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_kt_header_user_menu_toggle</name>
+   <tag></tag>
+   <elementGuidId>554a2dde-90ed-46f8-8717-1d05040b7e75</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#kt_header_user_menu_toggle</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'kt_header_user_menu_toggle']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Newerrerret Account3Newerrerret Account3ceves28286@bittnex.comEdit AccountChange&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>21d7bbbf-d29f-44a0-9e88-788a12bdeb6c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>d-flex align-items-center ms-1 ms-lg-3</value>
+      <webElementGuid>df1ad47e-ae23-4ee4-bad2-46a599265c28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>kt_header_user_menu_toggle</value>
+      <webElementGuid>32537fe9-15b2-40d7-84c8-0b384b6a3d2a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Newerrerret Account3Newerrerret Account3ceves28286@bittnex.comEdit AccountChange PasswordSUBSCRIPTION PLAN$197 MonthlyUPDATEDSubscription Ends — August 17, 2026ManageSign Out</value>
+      <webElementGuid>82142e0e-6d8d-49f5-b833-b5567e215e3c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2c7971adfe11c13de700dd3f2cbccb0e</value>
+      <webElementGuid>143c0b12-1ca5-4710-b379-a7d93a2a4aff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'kt_header_user_menu_toggle']</value>
+      <webElementGuid>cab61003-a41f-4432-958b-995b2225de55</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'kt_header_user_menu_toggle']</value>
+      <webElementGuid>3767e5d2-0368-4c31-a090-57b525cee9b8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'kt_header_user_menu_toggle' and (text() = 'Newerrerret Account3Newerrerret Account3ceves28286@bittnex.comEdit AccountChange PasswordSUBSCRIPTION PLAN$197 MonthlyUPDATEDSubscription Ends — August 17, 2026ManageSign Out' or . = 'Newerrerret Account3Newerrerret Account3ceves28286@bittnex.comEdit AccountChange PasswordSUBSCRIPTION PLAN$197 MonthlyUPDATEDSubscription Ends — August 17, 2026ManageSign Out')]</value>
+      <webElementGuid>478dcae4-9dcb-45cc-a556-605338d0b146</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

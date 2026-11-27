@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Newerrerret Account3</name>
+   <tag></tag>
+   <elementGuidId>50a62050-ba32-4f62-b7bc-615e4a78889a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.symbol.cursor-pointer</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' symbol ') and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^Newerrerret Account3$/ >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>fc19c6f6-2807-4c31-8081-27b17ef545a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer symbol d-flex align-items-center symbol-30px symbol-md-40px</value>
+      <webElementGuid>5ffa32eb-75be-4c9e-b0c8-4fb35cffe6ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-trigger</name>
+      <type>Main</type>
+      <value>click</value>
+      <webElementGuid>421d34f7-df0c-4964-80a5-c207ba225875</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-attach</name>
+      <type>Main</type>
+      <value>parent</value>
+      <webElementGuid>d0028baa-a9c5-46da-84fe-7ce05647d125</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-placement</name>
+      <type>Main</type>
+      <value>bottom-end</value>
+      <webElementGuid>e292e64b-d92c-4614-83e7-2df43095e47a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-flip</name>
+      <type>Main</type>
+      <value>bottom</value>
+      <webElementGuid>4905ce8e-fdfa-4d08-9c88-9711890eaea5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Newerrerret Account3</value>
+      <webElementGuid>5b7af565-80fd-42f4-aea2-c4408428a1dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bb28150ada502765bbd59ea7e85a14a5</value>
+      <webElementGuid>55912d9c-7fe9-48ab-aa6e-9f4d9d9e84e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' symbol ') and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ')]</value>
+      <webElementGuid>f4b02bd1-13b1-45ad-82b9-3d3dc6332399</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' symbol ') and contains(concat(' ', normalize-space(@class), ' '), ' cursor-pointer ')]</value>
+      <webElementGuid>36443455-db5c-4649-9a0e-88b8b1d72896</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Newerrerret Account3' or . = 'Newerrerret Account3')]</value>
+      <webElementGuid>dbb0f864-b453-4f4e-a71f-a9ce764977d1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

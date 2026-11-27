@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_NAV_001_Verify_All_Tabs</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8c948cf9-4241-4ff8-b5b0-071a20321ed1</testCaseGuid>
+</TestCaseEntity>

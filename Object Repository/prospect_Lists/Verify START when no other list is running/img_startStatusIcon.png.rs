@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_startStatusIcon.png</name>
+   <tag></tag>
+   <elementGuidId>8ad2e152-fca2-40ce-8168-a6d73261db4a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Paused ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-content-between ')]//*[@alt = 'startStatusIcon.png']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.Paused.justify-content-between [alt=&quot;startStatusIcon\.png&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\37 04973&quot;] >> internal:role=img[name=&quot;startStatusIcon.png&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>589feae5-bcea-4078-b1d3-ecfb0eac0710</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/startStatusIcon.png</value>
+      <webElementGuid>253b4316-b3a1-4359-b1be-209be0eb5784</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>status_icon_style</value>
+      <webElementGuid>4575fe1b-a3c2-46e3-9c05-0936d6d2ae08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>startStatusIcon.png</value>
+      <webElementGuid>9d664032-4e2d-4bf8-b80f-8261af1193e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a7bdfa6715cb797f3f57bacb804b9d91</value>
+      <webElementGuid>440bf897-4e44-4a1a-b70f-1d58be014fbf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Paused ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-content-between ')]//*[@alt = 'startStatusIcon.png']</value>
+      <webElementGuid>968a2dcb-1983-46e2-b496-fdbf56c4ccba</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Paused ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-content-between ')]//*[@alt = 'startStatusIcon.png']</value>
+      <webElementGuid>dee253cb-5bb1-435d-a7bf-74855dfc97b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/startStatusIcon.png' and @alt = 'startStatusIcon.png']</value>
+      <webElementGuid>278de417-97d4-4527-8c90-3dda295187dd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

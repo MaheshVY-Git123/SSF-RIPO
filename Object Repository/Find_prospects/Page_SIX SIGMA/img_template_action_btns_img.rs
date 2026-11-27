@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_template_action_btns_img</name>
+   <tag></tag>
+   <elementGuidId>9f607986-c893-4d76-972b-36fad5e8dcce</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[src=&quot;\/media\/misc\/template-save-image\.png&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@src = '/media/misc/template-save-image.png']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.custom-preivew-save-conatiner > button:nth-child(2)</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>d3268bfa-77cb-4914-913f-74d153ca61b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>template_action_btns_img </value>
+      <webElementGuid>f84964e3-c40e-4e0f-8e63-7e93913f09f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/template-save-image.png</value>
+      <webElementGuid>10afcdc7-2b94-4e35-8026-234f7288a8f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f7e1531b5e8d2ef974adfff45a1c52a7</value>
+      <webElementGuid>110a6a39-18fe-4aac-a9d8-4fc22469d36f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@src = '/media/misc/template-save-image.png']</value>
+      <webElementGuid>30d2372b-85d3-41cf-94cd-a83496f129a5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@src = '/media/misc/template-save-image.png']</value>
+      <webElementGuid>b9f8d949-fb54-4f85-b292-d466a4cc37f5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/template-save-image.png']</value>
+      <webElementGuid>4fbe51ad-5001-4a81-be80-1ceea08b1c13</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_NAV_004_Verify_Training_Tab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6d16dfcb-1701-49cb-9642-114aee4ae539</testCaseGuid>
+</TestCaseEntity>

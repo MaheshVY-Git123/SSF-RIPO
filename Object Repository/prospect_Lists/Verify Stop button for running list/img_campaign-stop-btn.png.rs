@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_campaign-stop-btn.png</name>
+   <tag></tag>
+   <elementGuidId>320c397a-0b56-4aa5-8b5c-3e4d2c8f0292</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Running ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-content-between ')]//*[@alt = 'campaign-stop-btn.png']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.Running.justify-content-between [alt=&quot;campaign-stop-btn\.png&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\37 04973&quot;] >> internal:role=img[name=&quot;campaign-stop-btn.png&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>a16db0b1-1825-47b5-98ac-bc7414de0145</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/campaign-stop-btn.png</value>
+      <webElementGuid>bfd188b1-ccbe-4bf9-aae3-1b8ac3eadaa9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>status_icon_style</value>
+      <webElementGuid>bbb760bc-524e-47b4-b05d-96ce4256552d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>campaign-stop-btn.png</value>
+      <webElementGuid>88290877-29c2-48d7-9c3e-1328fde491ad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-eb3fde17c4dbf43319da1e0ff93e1124</value>
+      <webElementGuid>2e765130-8604-4d50-b8fe-01dffe7b393f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Running ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-content-between ')]//*[@alt = 'campaign-stop-btn.png']</value>
+      <webElementGuid>fe748c4e-4deb-436e-a44a-0b5be44ab93b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Running ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-content-between ')]//*[@alt = 'campaign-stop-btn.png']</value>
+      <webElementGuid>730f8416-e432-4a9a-b2ba-dd36b982ca1f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/campaign-stop-btn.png' and @alt = 'campaign-stop-btn.png']</value>
+      <webElementGuid>f5fa5338-eaff-4436-8342-52746047b250</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EDIT_002_Update_Account_With_Valid_Details</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7f2c1f40-7551-4f2c-adbb-d1578cb904c0</testCaseGuid>
+</TestCaseEntity>

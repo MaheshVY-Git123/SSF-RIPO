@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_003_ Filter by List Status</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d8b683f3-b1fa-4c73-831f-67f7c4617f66</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>579caf63-a5f8-45f6-85c4-5735d96a09c2</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/prospect list/List_status</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>579caf63-a5f8-45f6-85c4-5735d96a09c2</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Status</value>
+      <variableId>241dfe2b-ab86-469f-8121-37a66fb7efcb</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>241dfe2b-ab86-469f-8121-37a66fb7efcb</id>
+      <masked>false</masked>
+      <name>Status</name>
+   </variable>
+</TestCaseEntity>

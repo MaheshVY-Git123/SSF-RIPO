@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_NAV_006_Verify_My_Profile_Tab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bf43b109-3fe7-46cf-993c-ee27f0b47a14</testCaseGuid>
+</TestCaseEntity>

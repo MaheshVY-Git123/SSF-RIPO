@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DS_004_Verify_Build_Relationships</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d9c1587e-e36a-49af-b8dd-027f4dd59313</testCaseGuid>
+</TestCaseEntity>

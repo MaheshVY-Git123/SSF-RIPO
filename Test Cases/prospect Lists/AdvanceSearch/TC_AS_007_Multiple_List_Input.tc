@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_007_Multiple_List_Input</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cd7c62ea-677a-4eb0-88fa-13559e16c4f0</testCaseGuid>
+</TestCaseEntity>

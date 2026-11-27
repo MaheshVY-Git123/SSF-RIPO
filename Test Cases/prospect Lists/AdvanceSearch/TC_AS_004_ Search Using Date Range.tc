@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_004_ Search Using Date Range</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>21fa8385-58f1-4b12-91c3-4aac67f8014e</testCaseGuid>
+</TestCaseEntity>

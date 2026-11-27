@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DS_005_Verify_Stay_Connected</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b415c284-acba-4b77-b390-626327792fe0</testCaseGuid>
+</TestCaseEntity>

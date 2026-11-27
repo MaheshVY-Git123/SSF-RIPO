@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Referral</name>
+   <tag></tag>
+   <elementGuidId>15cdd4dd-d0a0-47fb-974b-f2d3ee61ee10</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.cus_desk_style_item_ui .Referral</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Referral ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Referral&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ee9e2ef2-3a3e-474d-a792-b277bd7e8b13</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>menu-title Referral</value>
+      <webElementGuid>102bd51c-59f6-4b08-930b-271cc23e8942</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Referral</value>
+      <webElementGuid>8addeca0-e153-4878-8abb-7fd2036f5d8b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d80929eae5fb883777bb80bab1a299ca</value>
+      <webElementGuid>84896699-aa1e-4362-b17f-d6cc8029e5e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Referral ')]</value>
+      <webElementGuid>4ea5f5f9-4450-4957-be9a-9b0b20c1117d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' Referral ')]</value>
+      <webElementGuid>31c7846f-28bb-4756-9bfb-29463587b4d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Referral' or . = 'Referral')]</value>
+      <webElementGuid>d9ca2b98-95e4-4720-8fc2-11c962110cb6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

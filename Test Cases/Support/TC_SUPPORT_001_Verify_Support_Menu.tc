@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that the Support menu opens and displays all support options.</description>
+   <name>TC_SUPPORT_001_Verify_Support_Menu</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9131ddb1-d8b4-4d0e-84e9-bd096086f248</testCaseGuid>
+</TestCaseEntity>

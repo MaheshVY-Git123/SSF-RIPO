@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_NAV_002_Verify_Find_Prospects_Tab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>16efcedd-eed5-47bc-b748-aa8f7662a452</testCaseGuid>
+</TestCaseEntity>

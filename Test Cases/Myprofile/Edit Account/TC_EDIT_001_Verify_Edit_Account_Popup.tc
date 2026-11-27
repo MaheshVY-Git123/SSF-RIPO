@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EDIT_001_Verify_Edit_Account_Popup</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>692d6b70-3405-44b8-b2a9-0da44f074cc8</testCaseGuid>
+</TestCaseEntity>

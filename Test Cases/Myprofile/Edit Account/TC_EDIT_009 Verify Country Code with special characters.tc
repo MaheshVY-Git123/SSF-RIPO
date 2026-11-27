@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EDIT_009 Verify Country Code with special characters</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>feb30633-16d6-4183-9f7a-dd65e7449e1b</testCaseGuid>
+</TestCaseEntity>

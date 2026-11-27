@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DS_006_Verify_Success_section</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>142ebe55-56e3-4f84-af26-11d9a634c87a</testCaseGuid>
+</TestCaseEntity>

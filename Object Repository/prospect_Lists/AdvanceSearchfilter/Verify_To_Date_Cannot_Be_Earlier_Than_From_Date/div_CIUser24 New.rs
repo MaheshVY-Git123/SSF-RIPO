@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_CIUser24 New</name>
+   <tag></tag>
+   <elementGuidId>9c81e8cf-1075-4d10-a21b-6df12aa88cd3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-kt-menu-flip=&quot;bottom&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-kt-menu-flip = 'bottom']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^CIUser24 New$/ >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>7d0e7772-9fef-4296-8d02-f3312b95d8ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer symbol d-flex align-items-center symbol-30px symbol-md-40px</value>
+      <webElementGuid>dd39b861-eba3-4f00-ba97-9dbdcb884e4f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-trigger</name>
+      <type>Main</type>
+      <value>click</value>
+      <webElementGuid>26ed6cc5-888f-4879-b3fe-c385a05410c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-attach</name>
+      <type>Main</type>
+      <value>parent</value>
+      <webElementGuid>a579db88-f682-4bc3-8a58-ab9e524073ad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-placement</name>
+      <type>Main</type>
+      <value>bottom-end</value>
+      <webElementGuid>109efdef-c498-49b9-bd16-12a19b2efc63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-kt-menu-flip</name>
+      <type>Main</type>
+      <value>bottom</value>
+      <webElementGuid>74d8801f-4a7e-476d-92bd-e73169a8c035</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>CIUser24 New</value>
+      <webElementGuid>437c247c-3671-48d1-a925-9aeec24fd834</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cd6f53919d83c3789bf6021b74b442b2</value>
+      <webElementGuid>1004c3f1-9dc0-4605-8f1a-4ee38c917dea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-kt-menu-flip = 'bottom']</value>
+      <webElementGuid>c76a74e7-4f4c-46c3-a5a5-c21f86c5275d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-kt-menu-flip = 'bottom']</value>
+      <webElementGuid>fee2f9d6-ee63-4236-bfd4-1eed85589b65</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'CIUser24 New' or . = 'CIUser24 New')]</value>
+      <webElementGuid>75454975-6061-4ea9-b01c-8fee202065ad</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Support_1</name>
+   <tag></tag>
+   <elementGuidId>d9d98a66-4d81-4257-8221-455fa3394592</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.cus_desk_style_item_ui .popup-header</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' popup-header ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Support&quot;s >> nth=3</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>c8876359-3d3a-4b62-8411-6fde01cb3d9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>popup-header</value>
+      <webElementGuid>f34c1c6f-fb02-4d15-8709-36a7fca9eb5a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Support</value>
+      <webElementGuid>f8986c1d-b6ad-4fcd-b030-e9fe5fc390dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-fb8e1a23173eb9e21842b248f7170322</value>
+      <webElementGuid>325c4d62-c3df-4c6c-80dd-2864e4d20564</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' popup-header ')]</value>
+      <webElementGuid>e9000296-2903-441e-b5c5-4350225fe0ca</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cus_desk_style_item_ui ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' popup-header ')]</value>
+      <webElementGuid>e84dff88-e45f-48b8-9d3d-5e8072c6850a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Support' or . = 'Support')]</value>
+      <webElementGuid>b09e80c3-f2ad-44bf-a0aa-3d548bcf12c6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_SUPPORT_004_Verify_Training_Center</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9573d350-0eb2-4f21-bf9e-24e81dd3f4fe</testCaseGuid>
+</TestCaseEntity>

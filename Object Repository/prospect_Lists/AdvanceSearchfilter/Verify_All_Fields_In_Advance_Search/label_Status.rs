@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Status</name>
+   <tag></tag>
+   <elementGuidId>aaa17f3c-cb40-4c99-93b1-56bd995278c5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campaign_filtet_field ')]//label[@class and contains(concat(' ', normalize-space(@class), ' '), ' form-label ') and contains(concat(' ', normalize-space(@class), ' '), ' fw-bold ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.campaign_filtet_field label.form-label.fw-bold</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Status&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>ae7c44f1-9066-4297-8edf-20d0dad56983</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-label fs-6 fw-bold</value>
+      <webElementGuid>9c272180-10c8-429b-9135-d48c1a061100</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Status</value>
+      <webElementGuid>142644eb-8c4e-46e5-b66d-6c5dc50ac362</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-98baa7bbfa9394459c8369a30e5209f8</value>
+      <webElementGuid>3e6b9472-be30-4e09-90bd-49aacbb45dd0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campaign_filtet_field ')]//label[@class and contains(concat(' ', normalize-space(@class), ' '), ' form-label ') and contains(concat(' ', normalize-space(@class), ' '), ' fw-bold ')]</value>
+      <webElementGuid>cc0ed65c-850d-4ff2-91c2-d25ea32a3804</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campaign_filtet_field ')]//label[@class and contains(concat(' ', normalize-space(@class), ' '), ' form-label ') and contains(concat(' ', normalize-space(@class), ' '), ' fw-bold ')]</value>
+      <webElementGuid>8a7cc2b9-b539-4c83-b475-0e2e15cecae4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'Status' or . = 'Status')]</value>
+      <webElementGuid>32ae5b54-18c8-4958-b3e3-c367352732ca</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

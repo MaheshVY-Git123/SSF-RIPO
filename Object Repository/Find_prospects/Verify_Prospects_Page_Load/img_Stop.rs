@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Stop</name>
+   <tag></tag>
+   <elementGuidId>95d632d0-2d15-431a-a267-69d667a8bb1f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.campagin_card:nth-child(4) [alt=&quot;stopInactive\.png&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and (position() = 4)]//*[@alt = 'stopInactive.png']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>[id=&quot;\37 10203&quot;] >> internal:role=img[name=&quot;stopInactive.png&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>2301e6d3-e0e1-4949-aac5-ae70d2e5a257</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/media/misc/stopInactive.png</value>
+      <webElementGuid>cd558e68-cf23-4e14-bfdf-f88783df4cc4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>status_icon_style Stopped</value>
+      <webElementGuid>abe411f9-6317-49b6-9210-7d82df472784</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>stopInactive.png</value>
+      <webElementGuid>5f961862-4aab-4319-8882-1871c8cdf8f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Stop</value>
+      <webElementGuid>60023b4a-ffd9-4d27-8ce3-f6534ff8ec83</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7c595e46a8bcae2852dc6872deda0017</value>
+      <webElementGuid>240d4708-1bb9-44d9-a0de-c38579d8bdd1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and (position() = 4)]//*[@alt = 'stopInactive.png']</value>
+      <webElementGuid>34737905-d6a0-4ce1-af7b-99797ef57c49</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' campagin_card ') and (position() = 4)]//*[@alt = 'stopInactive.png']</value>
+      <webElementGuid>61793feb-e09b-4494-a065-b59a6f47f53d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/media/misc/stopInactive.png' and @alt = 'stopInactive.png' and @title = 'Stop']</value>
+      <webElementGuid>6683c58c-13f2-46ad-bf67-9b6e1e302e9c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PL_003_Prevent_Second_List</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4543275a-c585-48c1-81a2-9f123f33cb3a</testCaseGuid>
+</TestCaseEntity>

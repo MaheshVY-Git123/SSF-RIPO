@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_NAV_001_Verify_Daily_System_Tab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cac2b317-2685-4654-b1bc-cdbf54c433e7</testCaseGuid>
+</TestCaseEntity>

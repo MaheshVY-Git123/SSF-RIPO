@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PL_005_Verify Ready list cannot be deleted</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>905af73f-e1d9-4022-8410-0f69e9588333</testCaseGuid>
+</TestCaseEntity>

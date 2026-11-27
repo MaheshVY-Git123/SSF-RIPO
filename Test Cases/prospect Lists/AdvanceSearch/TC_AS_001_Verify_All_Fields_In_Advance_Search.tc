@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AS_001_Verify_All_Fields_In_Advance_Search</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e6c6c11-23c0-4858-8fa7-6c065617b738</testCaseGuid>
+</TestCaseEntity>

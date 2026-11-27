@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PL_006_ Verify Paused list cannot be deleted</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8d3025f5-5979-4b8e-bd23-2b8b3934a904</testCaseGuid>
+</TestCaseEntity>
